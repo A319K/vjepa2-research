@@ -19,6 +19,13 @@ run_pretrain.py
 *.egg-info/
 *.ipynb_checkpoints/
 
+build/
+copy_paste
+sample_video.mp4
+ssv2_classes.json
+*.pdf
+*.pt
+
 traces/
 third_party/*
 
